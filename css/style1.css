@@ -1,0 +1,288 @@
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0; 
+    background-color: white;
+}
+
+ul {
+    padding: 0 !important;
+    margin: 0;
+}
+
+
+main {
+    margin: 0 auto;
+    max-width: 100%;
+    padding: 0 10px;
+    padding-left: 50px;
+}
+.menu-principal {
+    width: 100%;
+    background-color: #252323;
+    height: 100px;
+}
+
+.logo{
+    padding: 17px;
+    padding-left: 100px;
+    width: 70%;
+    float: left;
+    position: relative;
+    display: flex;
+    align-items: center;
+    
+}
+
+.logo img {
+    height: 90px;
+    width: 110px;
+    position: relative;
+    bottom: 20px;
+    right: 60px;
+    padding-top: 10px;
+    border: none;
+    background-color: transparent;
+    font-size: 10px;
+
+}
+.logo h1 {
+    position: absolute;
+    padding-bottom: 30px;
+    font-size: 30px; 
+    margin: 0 auto;
+    padding-left: 60px;
+    border: none;
+    color: lightgreen;
+    font-family: sans-serif; 
+}
+.redes-sociais ul li{
+    display: inline-block;
+    margin-right: 10px;
+    list-style: none;
+}
+.redes-sociais{
+    padding-top: 20px;
+    width: 20%;
+    float: right;
+    
+}
+
+.ft{
+    width: 25px; 
+    height: 25px;
+    
+   
+}
+.ft img {
+    width: 100%;
+    height: 100%;  
+}
+.redes-sociais ul li a img{
+  transition: all 0.3s ease-in-out;
+}
+.redes-sociais ul li a:hover img{
+    transform: scale(1.2);
+    
+}
+.header-2 {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+.menu-urls{
+    height: 89px;
+    border-bottom: 3px solid #efefef;
+
+}
+.menu ul li{
+    display: inline-block;
+    margin-right: 6px;
+    list-style: none;
+    padding: 0px;
+    height: 55px;
+}
+
+.menu ul li a{
+    color: #000;
+    text-decoration: none;
+    font-size: 15px;
+    text-transform: uppercase;
+}
+.menu ul li:hover{
+    border-bottom: 3px solid rgb(132, 252, 121);
+}
+.menu ul li a:hover{
+    color:  rgb(132, 252, 121);
+}
+.menu{
+    width: 70%;
+    float: left;
+}
+
+.busca {
+    width: 30%;
+    float: right;
+    text-align: center;
+    margin-top: -12px;}
+
+.busca input{
+    background-image: url('../img/icone-search.png');
+    background-repeat: no-repeat;
+    background-position: 95%;
+    padding: 12px;
+    width: 155px;
+    margin-top: 5px;
+    height: 10px;
+    border: 1px solid #000;
+    border-radius: 10px;
+}
+
+
+.login-container {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-container input {
+    width: 90%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+.login-container button {
+    padding: 12px;
+    width: 95%;
+    margin-top: 10px;
+}
+
+.perfil-container {
+    display: none;
+}
+
+/* Cadastro e perfil */
+.cadastro-item {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cadastro-item h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.cadastro-item p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.acoes-cadastro {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-btn {
+    background-color: #1976d2;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #1565c0;
+}
+
+.delete-btn {
+    background-color: #d32f2f;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c62828;
+}
+
+.editable {
+    font-weight: bold;
+    color: #555;
+    cursor: pointer;
+}
+
+/* Rodapé */
+footer {
+    width: 100%;
+    background-color: #000;
+    color: white;
+    margin-top: 60px;
+    padding: 30px 20px;
+    clear: both;
+    font-size: 16px;
+    line-height: 1.6;
+    border-top: 3px solid #4CAF50;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer a {
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer .container1 {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+footer nav {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+footer nav a {
+    color: white;
+    margin: 10px 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+    color: yellowgreen;
+}
+#mensagemErro {
+  color: red;
+}
+.textarea-form {
+  width: 494px;
+  height: 75px;
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miau Suporte</title>
+  <link rel="stylesheet" href="css/style1.css" />
+  <link rel="shortcut icon" href="imagens/pet_shop2.png" type="image/x-icon" />
+</head>
+
+
+<body id="pagina-contato">
+  <header class="menu-principal">
+    <main>
+      <div class="header-1">
+        <div class="logo">
+          <img src="imagens/pet_shop.png" alt="Logo Pet Shop" />
+          <h1>Miau Suporte</h1>
+        </div>
+        <div class="redes-sociais">
+          <ul>
+            <li>
+              <a href="">
+                <div class="ft">
+                  <img src="imagens/instagram.png" alt="instagram" />
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="">
+                <div class="face">
+                  <img src="imagens/face.png" alt="facebook" />
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="">
+                <div class="tw">
+                  <img src="imagens/tw.png" alt="twitter" />
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="">
+                <div class="linkedin">
+                  <img src="imagens/linkedin.png" alt="linkedin" />
+                </div>
+              </a>
+            </li>
+          </ul>
+      </div>
+    </main>
+  </header>
+
+  <section id="header_2">
+    <main class="col-100 menu-urls">
+      <div class="header-2">
+        <div class="menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Cadastrar.html">Cadastrar</a></li>
+            <li><a href="busca.html">Buscar meu pet</a></li>
+            <li><a href="curiosidades.html">Curiosidades</a></li>
+            <li><a href="local.html">Local de atendimento</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="busca">
+          <input placeholder="O que procurar?" type="text" />
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <div class="login-container">
+    <h2>Login</h2>
+    <input type="email" id="emailLogin" placeholder="Digite seu email" required />
+    <input type="password" id="senhaLogin" placeholder="Digite sua senha" required />
+    <button onclick="login()">Entrar</button>
+    <p id="mensagemErro"></p>
+  </div>
+
+  <div id="perfilContainer" class="perfil-container">
+    <h2>Meu Perfil</h2>
+    <div id="perfilLista"></div>
+    <button id="sair" onclick="logout()">Sair</button>
+  </div>
+
+  <footer>
+    <div class="container1">
+      <nav>
+          <a href="guia.html">Guia</a>
+          <a href="categorias.html">Categorias</a>
+          <a href="servicos.html">Serviços</a>
+          <a href="blog.html">Blog</a>
+          <a href="contato.html">Contato</a>
+      </nav>
+      <p>© 2025 Miau Suporte - Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+
+
+  <script src="js/perfil.js"></script>
+  
+</body>
+</html>
